@@ -1,4 +1,4 @@
-# Elec3_NodeJS_Program (Set 1)
+# ELEC3-Nodejs-Medrano (Set 1)
 
 **Name:** Mark Allen Medrano
 **Section:** IV-BSIT B
@@ -21,7 +21,7 @@
 **1. Clone the repository** (first time only):
 
     git clone https://github.com/Aizz27/ELEC3-Nodejs-Medrano.git
-    cd Elec3_NodeJS_Program
+    cd ELEC3-Nodejs-Medrano
 
 **2. Switch to the Set 1 branch:**
 
@@ -50,7 +50,7 @@ The `*` should be next to `set-1`. You should also see the folders N1-setup, N2_
 
 ## How to run
 
-Open a terminal in the main project folder (Elec3_NodeJS_Program), then run the program you want.
+Open a terminal in the main project folder (ELEC3-Nodejs-Medrano), then run the program you want.
 
 **N1: Project setup, npm, and package.json**
 
