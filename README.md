@@ -3,7 +3,7 @@
 **Name:** Mark Allen Medrano
 **Section:** IV-BSIT B
 
-**Repository:** https://github.com/Aizz27/Elec3_NodeJS_Program
+**Repository:** https://github.com/Aizz27/ELEC3-Nodejs-Medrano
 
 ## Activities
 
