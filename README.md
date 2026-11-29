@@ -41,7 +41,7 @@ If Git says the branch is not found, download the latest branches first and try 
 
     git branch
 
-The `*` should be next to `set-1`. You should also see the folders N1_project_setup, N2_modular_calculator, N3_file_manager, and screenshots.
+The `*` should be next to `set-1`. You should also see the folders N1-setup, N2_modular_calculator, N3_file_manager, and screenshots.
 
 **Note:** After the Set 1 pull request is merged, all the code is also on the `main` branch:
 
@@ -56,12 +56,12 @@ Open a terminal in the main project folder (Elec3_NodeJS_Program), then run the 
 
 The node_modules folder is not uploaded to GitHub, so install the packages first:
 
-    cd N1_project_setup
+    cd N1-setup
     npm install
     npm start
     cd ..
 
-This prints the project name, version, and author from package.json, and the total, average, and highest of a list of scores using the lodash package.
+This runs index.js through the start script in package.json and prints a hello message with my name.
 
 **N2: Modular calculator**
 
@@ -79,7 +79,17 @@ Choose an option from the menu (1 to 8). Choose 8 to exit. Files are saved in th
 
 ### N1: Project setup, npm, and package.json
 
-![N1 output](screenshots/N1_output.png)
+Node.js and npm versions:
+
+![N1 versions](screenshots/N1_versions.png)
+
+The package.json file:
+
+![N1 package.json](screenshots/N1_package_json.png)
+
+Running the project with npm start:
+
+![N1 npm start](screenshots/N1_npm_start.png)
 
 ### N2: Modular calculator
 
