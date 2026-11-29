@@ -20,7 +20,7 @@
 
 **1. Clone the repository** (first time only):
 
-    git clone https://github.com/Aizz27/Elec3_NodeJS_Program.git
+    git clone https://github.com/Aizz27/ELEC3-Nodejs-Medrano.git
     cd Elec3_NodeJS_Program
 
 **2. Switch to the Set 1 branch:**
