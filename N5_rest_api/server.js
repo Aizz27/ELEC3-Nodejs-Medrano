@@ -44,6 +44,7 @@ app.put("/api/students/:id", (req, res) => {
   res.json(student);
 });
 
+
 app.delete("/api/students/:id", (req, res) => {
   const index = students.findIndex((s) => s.id === Number(req.params.id));
   if (index === -1) {
